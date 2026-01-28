@@ -16,7 +16,7 @@ function Collapsable({
       <div
         className={`collapsible-content ${collapsed ? "collapsed" : "expanded"}`}
         style={{
-          maxHeight: `${collapsed ? height : "5000px"}`, // Use a large value for expanded state
+          maxHeight: `${collapsed ? height : "10000px"}`, // Use a large value for expanded state
         }}
       >
         {children}
