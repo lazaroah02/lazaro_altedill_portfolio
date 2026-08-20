@@ -104,6 +104,131 @@
         "certificates/certificado-fundamentos-ing-software.webp"
     ],
     "projects": {
+        "printai_technical_interview": {
+            "name": "Print AI Technical Interview",
+            "role": "End-to-End Developer",
+            "description": "Agentic System in n8n as part of a technical test. The AI Agent had memory and two tools that it used to answer user questions. The tools were two API endpoints built with FastAPI, which provided data by scraping two websites to fetch books (stored in Redis) and real-time news from Hacker News. I created a custom chatbot frontend to interact with the agent. Everything was built from scratch and prepared for production using Docker containers, as the role required end-to-end development.",
+            "link": "",
+            "images": [
+                "projects/printai-interview/01.webp",
+                "projects/printai-interview/02.webp",
+                "projects/printai-interview/03.webp"
+            ],
+            "tecnologies": [
+                {
+                    "name": "React js",
+                    "img": "tecnologies_images/react.svg"
+                },
+                {
+                    "name": "Python",
+                    "img": "tecnologies_images/python.svg"
+                },
+                {
+                    "name": "FastAPI",
+                    "img": "tecnologies_images/FastAPI.svg"
+                },
+                {
+                    "name": "Redis",
+                    "img": "tecnologies_images/redis.svg"
+                },
+                {
+                    "name": "n8n",
+                    "img": "tecnologies_images/n8n.svg"
+                },
+                {
+                    "name": "Docker",
+                    "img": "tecnologies_images/docker.svg"
+                },
+                {
+                    "name": "Git",
+                    "img": "tecnologies_images/git.svg"
+                },
+                {
+                    "name": "GitHub",
+                    "img": "tecnologies_images/github.svg"
+                }
+            ]
+        },
+        "fasstmoney": {
+            "name": "FasstMoney — Fintech Platform",
+            "role": "Lead Software Engineer & Full Stack Developer",
+            "description": "Designed and developed a multi-currency financial platform supporting wallets, currency exchange, international remittances, internal transfers and more. Built a modular Django REST API with 9 domain-driven apps, a Strategy Pattern-based transaction engine with 6 transaction types, and 3 React/TypeScript frontends (landing, user dashboard, admin panel). Implemented financial safety mechanisms including row-level locking, optimistic locking, idempotency keys, and KYC verification workflows.",
+            "link": "https://fasstmoney.com/",
+            "images": [
+                "projects/fasstmoney/01.webp",
+                "projects/fasstmoney/02.webp",
+                "projects/fasstmoney/03.webp",
+                "projects/fasstmoney/04.webp"
+            ],
+            "tecnologies": [
+                {
+                    "name": "React js",
+                    "img": "tecnologies_images/react.svg"
+                },
+                {
+                    "name": "Tailwind CSS",
+                    "img": "tecnologies_images/tailwind.svg"
+                },
+                {
+                    "name": "TypeScript",
+                    "img": "tecnologies_images/typescript.svg"
+                },
+                {
+                    "name": "Django",
+                    "img": "tecnologies_images/django.svg"
+                },
+                {
+                    "name": "Python",
+                    "img": "tecnologies_images/python.svg"
+                },
+                {
+                    "name": "Astro",
+                    "img": "tecnologies_images/astro.svg"
+                },
+                {
+                    "name": "Git",
+                    "img": "tecnologies_images/git.svg"
+                },
+                {
+                    "name": "GitHub",
+                    "img": "tecnologies_images/github.svg"
+                }
+            ]
+        },
+        "socal_dumpsters": {
+            "name": "Socal Dumpsters LLC Website",
+            "role": "Front-End Developer",
+            "description": "SOCAL DUMPSTERS LLC is a premier, locally-owned roll-off service providing efficient waste management solutions across the Southern California region. I developed a website to showcase their services and help them reach more clients.",
+            "link": "https://socal-dumpsters.com/",
+            "images": [
+                "projects/socal-dumpsters/01.webp",
+                "projects/socal-dumpsters/02.webp",
+                "projects/socal-dumpsters/03.webp",
+                "projects/socal-dumpsters/04.webp"
+            ],
+            "tecnologies": [
+                {
+                    "name": "Astro",
+                    "img": "tecnologies_images/astro.svg"
+                },
+                {
+                    "name": "React js",
+                    "img": "tecnologies_images/react.svg"
+                },
+                {
+                    "name": "TypeScript",
+                    "img": "tecnologies_images/typescript.svg"
+                },
+                {
+                    "name": "Git",
+                    "img": "tecnologies_images/git.svg"
+                },
+                {
+                    "name": "GitHub",
+                    "img": "tecnologies_images/github.svg"
+                }
+            ]
+        },
         "church_calendar": {
             "name": "The Resurrection Calendar",
             "role": "Full Stack(React Native-Expo/Django) Developer/Engineer",
@@ -191,51 +316,6 @@
                 {
                     "name": "TypeScript",
                     "img": "tecnologies_images/typescript.svg"
-                },
-                {
-                    "name": "Git",
-                    "img": "tecnologies_images/git.svg"
-                },
-                {
-                    "name": "GitHub",
-                    "img": "tecnologies_images/github.svg"
-                }
-            ]
-        },
-        "printai_technical_interview": {
-            "name": "Print AI Technical Interview",
-            "role": "End-to-End Developer",
-            "description": "Agentic System in n8n as part of a technical test. The AI Agent had memory and two tools that it used to answer user questions. The tools were two API endpoints built with FastAPI, which provided data by scraping two websites to fetch books (stored in Redis) and real-time news from Hacker News. I created a custom chatbot frontend to interact with the agent. Everything was built from scratch and prepared for production using Docker containers, as the role required end-to-end development.",
-            "link": "",
-            "images": [
-                "projects/printai-interview/01.webp",
-                "projects/printai-interview/02.webp",
-                "projects/printai-interview/03.webp"
-            ],
-            "tecnologies": [
-                {
-                    "name": "React js",
-                    "img": "tecnologies_images/react.svg"
-                },
-                {
-                    "name": "Python",
-                    "img": "tecnologies_images/python.svg"
-                },
-                {
-                    "name": "FastAPI",
-                    "img": "tecnologies_images/FastAPI.svg"
-                },
-                {
-                    "name": "Redis",
-                    "img": "tecnologies_images/redis.svg"
-                },
-                {
-                    "name": "n8n",
-                    "img": "tecnologies_images/n8n.svg"
-                },
-                {
-                    "name": "Docker",
-                    "img": "tecnologies_images/docker.svg"
                 },
                 {
                     "name": "Git",

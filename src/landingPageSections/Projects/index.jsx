@@ -23,12 +23,30 @@ function Projects({ id }) {
         />
 
         <ProjectComponent
+            role = {projects.fasstmoney.role}
+            projectName={projects.fasstmoney.name}
+            images={projects.fasstmoney.images}
+            link={projects.fasstmoney.link}
+            projectDescription={projects.fasstmoney.description}
+            tecnologies={projects.fasstmoney.tecnologies}
+        />
+
+        <ProjectComponent
             role = {projects.church_calendar.role}
             projectName={projects.church_calendar.name}
             images={projects.church_calendar.images}
             link={projects.church_calendar.link}
             projectDescription={projects.church_calendar.description}
             tecnologies={projects.church_calendar.tecnologies}
+        />
+
+        <ProjectComponent
+            role = {projects.socal_dumpsters.role}
+            projectName={projects.socal_dumpsters.name}
+            images={projects.socal_dumpsters.images}
+            link={projects.socal_dumpsters.link}
+            projectDescription={projects.socal_dumpsters.description}
+            tecnologies={projects.socal_dumpsters.tecnologies}
         />
 
         <ProjectComponent

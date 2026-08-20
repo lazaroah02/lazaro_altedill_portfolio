@@ -6,7 +6,7 @@ export function Title() {
       <h1 className="homepage-title">
         <span>Lazaro Altedill</span>
       </h1>
-      <h3 className="homepage-subtitle">Freelance Full Stack Developer with over 3 years of experience.</h3>
+      <h3 className="homepage-subtitle">Freelance Full Stack Developer with over 4 years of experience.</h3>
       <nav className = "homepage-buttons-container">
         <a href = "#projects">My Work</a>
         <a href = "#footer">Contanct Me</a>
