@@ -9,7 +9,7 @@ export function Title() {
       <h3 className="homepage-subtitle">Freelance Full Stack Developer with over 4 years of experience.</h3>
       <nav className = "homepage-buttons-container">
         <a href = "#projects">My Work</a>
-        <a href = "#footer">Contanct Me</a>
+        <a href = "#footer">Contact Me</a>
       </nav>
     </section>
   );

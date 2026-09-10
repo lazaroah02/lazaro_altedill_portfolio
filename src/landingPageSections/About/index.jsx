@@ -39,6 +39,14 @@ function About({ id }) {
           that I've obtained.
         </Paragraph>
       </Paragraph>
+      <div className="about-cv-buttons">
+        <a className="cv-download-button" href="/cv/CV-ES.pdf" download>
+          Download CV (ES)
+        </a>
+        <a className="cv-download-button" href="/cv/CV-EN.pdf" download>
+          Download CV (EN)
+        </a>
+      </div>
     </section>
   );
 }
